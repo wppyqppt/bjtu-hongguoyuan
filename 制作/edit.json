@@ -1,0 +1,272 @@
+{
+  "1": {
+    "name": "红果园",
+    "start": 1,
+    "end": 96,
+    "indoor": false
+  },
+  "2": {
+    "name": "南校门",
+    "start": 97,
+    "end": 192,
+    "indoor": false
+  },
+  "3": {
+    "name": "通衢",
+    "start": 193,
+    "end": 264,
+    "indoor": false
+  },
+  "4": {
+    "name": "饮水思源",
+    "start": 265,
+    "end": 360,
+    "indoor": false
+  },
+  "5": {
+    "name": "思源楼",
+    "start": 361,
+    "end": 456,
+    "indoor": false
+  },
+  "6": {
+    "name": "思源东楼",
+    "start": 457,
+    "end": 528,
+    "indoor": false
+  },
+  "7": {
+    "name": "银杏大道",
+    "start": 529,
+    "end": 600,
+    "indoor": false
+  },
+  "8": {
+    "name": "图书馆",
+    "start": 601,
+    "end": 696,
+    "indoor": false
+  },
+  "9": {
+    "name": "阅览室",
+    "start": 697,
+    "end": 744,
+    "indoor": true
+  },
+  "10": {
+    "name": "书页",
+    "start": 745,
+    "end": 792,
+    "indoor": true
+  },
+  "11": {
+    "name": "书库",
+    "start": 793,
+    "end": 840,
+    "indoor": true
+  },
+  "12": {
+    "name": "思源西楼",
+    "start": 841,
+    "end": 912,
+    "indoor": false
+  },
+  "13": {
+    "name": "逸夫教学楼",
+    "start": 913,
+    "end": 1008,
+    "indoor": false
+  },
+  "14": {
+    "name": "阶梯教室",
+    "start": 1009,
+    "end": 1056,
+    "indoor": true
+  },
+  "15": {
+    "name": "第九教学楼",
+    "start": 1057,
+    "end": 1128,
+    "indoor": false
+  },
+  "16": {
+    "name": "机械楼",
+    "start": 1129,
+    "end": 1224,
+    "indoor": false
+  },
+  "17": {
+    "name": "轨道实验室",
+    "start": 1225,
+    "end": 1272,
+    "indoor": true
+  },
+  "18": {
+    "name": "轮轨",
+    "start": 1273,
+    "end": 1320,
+    "indoor": true
+  },
+  "19": {
+    "name": "机车",
+    "start": 1321,
+    "end": 1416,
+    "indoor": false
+  },
+  "20": {
+    "name": "连杆",
+    "start": 1417,
+    "end": 1488,
+    "indoor": false
+  },
+  "21": {
+    "name": "詹天佑",
+    "start": 1489,
+    "end": 1584,
+    "indoor": false
+  },
+  "22": {
+    "name": "铁路展厅",
+    "start": 1585,
+    "end": 1632,
+    "indoor": true
+  },
+  "23": {
+    "name": "世纪钟",
+    "start": 1633,
+    "end": 1728,
+    "indoor": false
+  },
+  "24": {
+    "name": "天佑会堂",
+    "start": 1729,
+    "end": 1824,
+    "indoor": false
+  },
+  "25": {
+    "name": "礼堂",
+    "start": 1825,
+    "end": 1872,
+    "indoor": true
+  },
+  "26": {
+    "name": "楼座",
+    "start": 1873,
+    "end": 1920,
+    "indoor": true
+  },
+  "27": {
+    "name": "科学会堂",
+    "start": 1921,
+    "end": 2016,
+    "indoor": false
+  },
+  "28": {
+    "name": "明湖",
+    "start": 2017,
+    "end": 2112,
+    "indoor": false
+  },
+  "29": {
+    "name": "水禽",
+    "start": 2113,
+    "end": 2184,
+    "indoor": false
+  },
+  "30": {
+    "name": "湖心亭",
+    "start": 2185,
+    "end": 2280,
+    "indoor": false
+  },
+  "31": {
+    "name": "芳华园",
+    "start": 2281,
+    "end": 2376,
+    "indoor": false
+  },
+  "32": {
+    "name": "知行",
+    "start": 2377,
+    "end": 2472,
+    "indoor": false
+  },
+  "33": {
+    "name": "红果园宾馆",
+    "start": 2473,
+    "end": 2568,
+    "indoor": false
+  },
+  "34": {
+    "name": "体育馆",
+    "start": 2569,
+    "end": 2664,
+    "indoor": false
+  },
+  "35": {
+    "name": "羽毛球馆",
+    "start": 2665,
+    "end": 2712,
+    "indoor": true
+  },
+  "36": {
+    "name": "主运动场",
+    "start": 2713,
+    "end": 2808,
+    "indoor": false
+  },
+  "37": {
+    "name": "跑道",
+    "start": 2809,
+    "end": 2880,
+    "indoor": false
+  },
+  "38": {
+    "name": "东校区",
+    "start": 2881,
+    "end": 2976,
+    "indoor": false
+  },
+  "39": {
+    "name": "院系馆",
+    "start": 2977,
+    "end": 3072,
+    "indoor": false
+  },
+  "40": {
+    "name": "设计室",
+    "start": 3073,
+    "end": 3120,
+    "indoor": true
+  },
+  "41": {
+    "name": "林荫路",
+    "start": 3121,
+    "end": 3216,
+    "indoor": false
+  },
+  "42": {
+    "name": "落叶",
+    "start": 3217,
+    "end": 3288,
+    "indoor": false
+  },
+  "43": {
+    "name": "思源夕照",
+    "start": 3289,
+    "end": 3384,
+    "indoor": false
+  },
+  "44": {
+    "name": "湖光",
+    "start": 3385,
+    "end": 3480,
+    "indoor": false
+  },
+  "45": {
+    "name": "知行合一",
+    "start": 3481,
+    "end": 3576,
+    "indoor": false
+  }
+}
